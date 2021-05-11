@@ -1,0 +1,21 @@
+
+# Global view
+
+# OGS-v0
+
+## OGS-Explore
+
+To do: 🔴
+In progress: 🚧
+Done: ✔️
+
+| Takss | Responsible | Status | Notebooks | Data catalog |
+| --- |--- |--- |--- |--- |
+| Explore GCP | [Yann](https://github.com/bouffan) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/GCP_Exploration.ipynb) | [GCP Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/gcp/data-desc.json) |
+| Explore CDP| [Florestan](https://github.com/florestan92) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdp/cdp-notebook.ipynb) |  |
+| Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-cait-data-exploration.ipynb) |  |
+| Explore WRI-UNFCCC| [Lara](https://github.com/lara-krm) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-data-exploration.ipynb) |  |
+| Explore OWID | [Line](https://github.com/linetonthat) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-data-exploration.ipynb) |  [OWID Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/owid/data-desc.json) |
+| Explore PRIMAP-HIST| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/primap-hist/primap-hist-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/primap-hist/primap-hist-data-desc.json) |
+| Explore OECD | [Ernesto](https://github.com/egregorimar) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/oecd/oecd-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
+
