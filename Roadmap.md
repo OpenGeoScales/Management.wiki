@@ -67,14 +67,95 @@ The goal of this phase consists of testing the integration data model schema and
 
 ### OGS-Store
 
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Storage data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub), [Diem](https://github.com/diem-ai), [David](https://github.com/djam-dev)  | 🚧  | [Storage data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
+| Data base building | [Rafael](https://github.com/RafaelCartenet)  | 🚧  |  | 
+| geo_component table validation |  | 🔴  |  | 
+| emissions table validation |  | 🔴  |  | 
+| sectors table validation |  | 🔴  |  | 
+| gas table validation |  | 🔴  |  | 
+
 ### OGS-Expose
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Exposure data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  | [Exposure data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
+| API filters specification | [Saif](https://github.com/S-AI-F) | 🚧  | [Filters sepcificationl doc](https://github.com/OpenGeoScales/ogs-api/wiki/Filters) | 
+| API - country root | [Gilles](https://github.com/gillesgit-hub) | 🚧  | [API repository](https://github.com/OpenGeoScales/ogs-api/tree/feature/CreateBaseApi) | 
+| API - city root |  | 🔴 |  | 
+| API - grid root |  | 🔴 |  | 
 
 ## Cloud infrastructure
 
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Access management | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 management doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
+| Finance management| [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  |  | 
+
 ## Communication
+
+### Website & design
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Logo creation | [Antoine](https://github.com/gimk) | ✔️ | [Logo visuals](https://drive.google.com/drive/u/1/folders/1jI-u225KRDu8V8DyJ3MoGhqoK4TYFiCg)|
+| Graphical charter | [Antoine](https://github.com/gimk) | ✔️ | [Graphical template](https://drive.google.com/drive/u/1/folders/1jI-u225KRDu8V8DyJ3MoGhqoK4TYFiCg)|
+| Website v0 repository | [Saif](https://github.com/S-AI-F) | 🔴 | |
+| Website v0 content | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| Website v1 template | [Antoine](https://github.com/gimk) | ✔️ | [website templates benchmark](https://docs.google.com/document/d/1HmAr6rqY0sF8f9dciIATlQL_amodzU0anZxYO30_y9Q/edit)|
+| Website v1 repository | [Saif](https://github.com/S-AI-F) | 🔴 | |
+| Website v1 building | [Saif](https://github.com/S-AI-F), [Antoine P](https://github.com/gimk) | 🔴 | |
+| Website v1 content | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/TonioFr) | 🚧 | |
+
+### Networking
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Linked'in page | [Saif](https://github.com/S-AI-F) | ✔️ | [Linked'in page](https://www.linkedin.com/company/opengeoscales/)|
+| twitter account| [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| Partners referencing | [Saif](https://github.com/S-AI-F) | 🚧 | [potential partners](https://github.com/OpenGeoScales/Management/tree/main/partnership)|
+| Partnerships - Open Knowledge Foundation | [Saif](https://github.com/S-AI-F), | 🚧 | |
+| Partnerships - GCP | [Saif](https://github.com/S-AI-F), | 🚧 | |
+| Partnerships - WRI | [Saif](https://github.com/S-AI-F), | 🚧 | |
+| Partnerships - IGE | [Saif](https://github.com/S-AI-F), | 🚧 | |
+| Partnerships - Carbone4 | [Saif](https://github.com/S-AI-F), | 🚧 | |
+
+### Events
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Events referencing | [Saif](https://github.com/S-AI-F) | 🚧 | [Events inventory](https://github.com/OpenGeoScales/Management/tree/main/events)|
+| Net Zero Challenge | [Saif](https://github.com/S-AI-F) | ✔️ | |
+| Open data Days |  |  | |
+| Cop26 |  |  | |
 
 ## Product management
 
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Short term Roadmap management | [Saif](https://github.com/S-AI-F) | 🚧 | |
+| Long term Roadmap management | [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| Contribution rules |  |  | |
+| Issue template |  |  | |
+| Use cases definition | [Antoine B](https://github.com/TonioFr) | 🚧 | |
+
 ## Administrative
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Association building | [Saif](https://github.com/S-AI-F), [David](https://github.com/djam-dev), [Sophie](https://github.com/SoSo-V) | ✔️ | |
+| Bank account | [Sophie](https://github.com/SoSo-V) | 🚧 | |
+| SIRET request | [Saif](https://github.com/S-AI-F) | 🚧 | |
+
+## Funding
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Funding referencing | [Saif](https://github.com/S-AI-F) | 🚧 | [Funding inventory](https://github.com/OpenGeoScales/Management/tree/main/funding) |
+| Net Zero Challenge Price | [Saif](https://github.com/S-AI-F) | ✔️ | |
+| European Open Data Days Price | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| AWS credits | [Saif](https://github.com/S-AI-F) | 🔴 | |
+| Microsoft Azure credits | [Saif](https://github.com/S-AI-F) | 🔴 | |
 
 # OGS-v1
