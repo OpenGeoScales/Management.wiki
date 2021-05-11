@@ -28,6 +28,10 @@ Done: ✔️
 | Tasks | Responsibles | Status | Delievery |
 | --- |--- |--- |--- |
 | Staging data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub)  | ✔️ | [Staging data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
+| Staging data mapping| [Saif](https://github.com/S-AI-F)  | ✔️ | [Staging data mapping doc](https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787) | 
+| GCP - Mapping test | [Yann](https://github.com/bouffan)  | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/Mapping_GCP.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/gcp/mapped/mapped_data_GCP.json) | 
+| OWID - Mapping test | [Line](https://github.com/linetonthat)  | 🚧  |  | 
+| WRI-CAIT - Mapping test |   | 🚧  |  | 
 
 ### OGS-Store
 
