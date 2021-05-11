@@ -25,6 +25,10 @@ Done: ✔️
 
 ### OGS-Integrate
 
+| Tasks | Responsibles | Status | Delievery |
+| --- |--- |--- |--- |
+| Staging data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub)  | ✔️ | [Staging data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
+
 ### OGS-Store
 
 ### OGS-Expose
