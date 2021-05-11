@@ -1,13 +1,14 @@
 
 # Global view
 
-# OGS-v0
-
-## OGS-Explore
-
 To do: 🔴
 In progress: 🚧
 Done: ✔️
+
+# OGS-v0
+
+## Data Tasks
+### OGS-Explore
 
 | Takss | Responsible | Status | Notebooks | Data catalog |
 | --- |--- |--- |--- |--- |
@@ -22,3 +23,18 @@ Done: ✔️
 | Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
 | Explore ADEME | [Saif](https://github.com/S-AI-F) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/ademe/ademe-beges-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
 
+### OGS-Integrate
+
+### OGS-Store
+
+### OGS-Expose
+
+## Cloud infrastructure
+
+## Communication
+
+## Product management
+
+## Administrative
+
+# OGS-v1
