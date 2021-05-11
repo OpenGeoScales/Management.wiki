@@ -1,9 +1,9 @@
 
 # Global view
 
-To do: 🔴
-In progress: 🚧
-Done: ✔️
+- To do: 🔴
+- In progress: 🚧
+- Done: ✔️
 
 # OGS-v0
 
@@ -25,13 +25,45 @@ Done: ✔️
 
 ### OGS-Integrate
 
-| Tasks | Responsibles | Status | Delievery |
+#### Testing integration model
+
+The goal of this phase consists of testing the integration data model schema and producing for each data source:
+- Necessary fields and cotegories mapping based on this document: https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787
+- Notebook for mapping data source with the defiend data model
+- A json file containing the mapped data source and stored in a `data source name/mapped/Mappaed_datasourcename.json`
+
+| Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Staging data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub)  | ✔️ | [Staging data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
 | Staging data mapping| [Saif](https://github.com/S-AI-F)  | ✔️ | [Staging data mapping doc](https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787) | 
 | GCP - Mapping test | [Yann](https://github.com/bouffan)  | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/Mapping_GCP.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/gcp/mapped/mapped_data_GCP.json) | 
 | OWID - Mapping test | [Line](https://github.com/linetonthat)  | 🚧  |  | 
-| WRI-CAIT - Mapping test |   | 🚧  |  | 
+| WRI-CAIT - Mapping test | [Clement](https://github.com/CJeannesson)  | 🚧  |  | 
+| WRI-UNFCCC - Mapping test | [Lara](https://github.com/lara-krm)  | 🚧  |  | 
+| CDP - Mapping test | [Florestan](https://github.com/florestan92)  | 🚧  |  | 
+| PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | 🚧  |  | 
+| OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
+| EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🚧  |  | 
+| CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  |  | 
+| ADEME - Mapping test | [Saif](https://github.com/S-AI-F) | 🚧  |  | 
+| S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
+| S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
+
+#### Data source integration
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Building connector framework | [Rafael](https://github.com/RafaelCartenet) | ✔️ | [Connectors Tutoriall doc](https://github.com/OpenGeoScales/ogs-connectors) |
+| GCP - Integration | [Yann](https://github.com/bouffan)  | 🔴  |  | 
+| OWID - Integration | [Line](https://github.com/linetonthat)  | 🔴  |  | 
+| WRI-CAIT - Integration| [Clement](https://github.com/CJeannesson)  | 🔴  |  | 
+| WRI-UNFCCC - Integration | [Lara](https://github.com/lara-krm)  | 🔴 |  | 
+| CDP - Integration | [Florestan](https://github.com/florestan92)  | 🔴  |  | 
+| PRIMAP-HIST - Integration | [Sebastien](https://github.com/sebastienbourgeois) | 🔴  |  | 
+| OECD - Integration | [Ernesto](https://github.com/egregorimar) | 🔴  |  | 
+| EDGAR - Integration | [David](https://github.com/djam-dev) | 🔴  |  | 
+| CDIAC - Integration | [Diem](https://github.com/diem-ai) | 🔴  |  | 
+| ADEME - Integration | [Saif](https://github.com/S-AI-F) | 🔴  |  | 
 
 ### OGS-Store
 
