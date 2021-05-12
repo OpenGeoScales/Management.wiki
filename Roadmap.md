@@ -21,7 +21,7 @@
 | Explore OECD | [Ernesto](https://github.com/egregorimar) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/oecd/oecd-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
 | Explore CDIAC| [Diem](https://github.com/diem-ai), [Antoine H](https://github.com/ibhalin) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/cdiac_analysis_diemb.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/cdiac/data-desc.json) |
 | Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
-| Explore ADEME | [Saif](https://github.com/S-AI-F) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/ademe/ademe-beges-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
+| Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/ademe/ademe-beges-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
 
 ### OGS-Integrate
 
@@ -45,7 +45,7 @@ The goal of this phase consists of testing the integration data model schema and
 | OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
 | EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🚧  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
-| ADEME - Mapping test | [Saif](https://github.com/S-AI-F) | 🚧  |  | 
+| ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🚧  |  | 
 | S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 | S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 
@@ -63,7 +63,7 @@ The goal of this phase consists of testing the integration data model schema and
 | OECD - Integration | [Ernesto](https://github.com/egregorimar) | 🔴  |  | 
 | EDGAR - Integration | [David](https://github.com/djam-dev) | 🔴  |  | 
 | CDIAC - Integration | [Diem](https://github.com/diem-ai) | 🔴  |  | 
-| ADEME - Integration | [Saif](https://github.com/S-AI-F) | 🔴  |  | 
+| ADEME - Integration | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 
 ### OGS-Store
 
