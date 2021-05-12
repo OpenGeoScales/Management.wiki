@@ -153,6 +153,10 @@ The goal of this phase consists of testing the integration data model schema and
 
 ### Expose
 
+#### Goals
+
+#### Tasks
+
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Exposure data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  | [Exposure data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
@@ -168,6 +172,10 @@ The goal of this phase consists of testing the integration data model schema and
 #### Doc
 
 - [API doc](https://github.com/OpenGeoScales/ogs-api/wiki)
+
+#### Slack channel
+
+- [ogs-data-engineering](https://join.slack.com/share/zt-q7gdqa9h-6L62afU68igNCZRR1M3qMg)
 
 ## Cloud infrastructure
 
