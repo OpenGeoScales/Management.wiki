@@ -44,7 +44,7 @@ The goal of this phase consists of testing the integration data model schema and
 | PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | 🚧  |  | 
 | OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
 | EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🚧  |  | 
-| CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  |  | 
+| CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
 | ADEME - Mapping test | [Saif](https://github.com/S-AI-F) | 🚧  |  | 
 | S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 | S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
