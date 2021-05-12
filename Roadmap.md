@@ -1,7 +1,7 @@
 
 # Global view
 
-This document porivdes a global view of teh OpenGeoScals project features and status at different dimensions.
+This document porivdes a global view of the OpenGeoScals project features and status with respect to its different dimensions.
 
 
 <p align="center">
@@ -23,7 +23,11 @@ Nomenclature:
 
 ### Explore
 
-| Takss | Responsible | Status | Delivery | 
+#### Goals
+
+#### Tasks
+
+| Tasks | Responsible | Status | Delivery | 
 | --- |--- |--- |--- |
 | Explore GCP | [Yann](https://github.com/bouffan) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/GCP_Exploration.ipynb) | 
 | Explore CDP| [Florestan](https://github.com/florestan92) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdp/cdp-notebook.ipynb) | 
@@ -36,7 +40,18 @@ Nomenclature:
 | Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
 | Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/ademe/ademe-beges-data-exploration.ipynb) | 
 
+#### Board
+
+- [Data Exploration Board](https://github.com/OpenGeoScales/ogs-data-exploration/projects/1)
+
+#### Doc
+
+
 ### Catalog
+
+#### Goals
+
+#### Tasks
 
 | Takss | Responsible | Status | Delivery |
 | --- |--- |--- |--- |
@@ -51,6 +66,12 @@ Nomenclature:
 | Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
 | Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
 | Combine Data catalog | [Line](https://github.com/linetonthat), [Saif](https://github.com/S-AI-F) | 🔴 |   |
+
+#### Board
+
+- [Data Exploration Board](https://github.com/OpenGeoScales/ogs-data-exploration/projects/1)
+
+#### Doc
 
 ### Integrate
 
@@ -94,9 +115,13 @@ The goal of this phase consists of testing the integration data model schema and
 | CDIAC - Integration | [Diem](https://github.com/diem-ai) | 🔴  |  | 
 | ADEME - Integration | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 
-#### Slack canal
+#### Slack channel
 
 - [ogs-data-integration](https://join.slack.com/share/zt-qbphsm84-KevSZA7HK78e1EawTdtW4Q)
+
+#### Board
+
+- [Data Mapping Board](https://github.com/OpenGeoScales/ogs-data-exploration/projects/2)
 
 #### Doc
 
@@ -104,6 +129,8 @@ The goal of this phase consists of testing the integration data model schema and
 - [Data mapping specification](https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787)
 
 ### Store
+
+#### Goals
 
 #### Tasks
 
@@ -116,9 +143,11 @@ The goal of this phase consists of testing the integration data model schema and
 | sectors table validation |  | 🔴  |  | 
 | gas table validation |  | 🔴  |  | 
 
-#### Slack canal
+#### Slack channel
 
 - [ogs-data-engineering](https://join.slack.com/share/zt-q7gdqa9h-6L62afU68igNCZRR1M3qMg)
+
+#### Board
 
 #### Doc
 
@@ -131,6 +160,14 @@ The goal of this phase consists of testing the integration data model schema and
 | API - country root | [Gilles](https://github.com/gillesgit-hub) | 🚧  | [API repository](https://github.com/OpenGeoScales/ogs-api/tree/feature/CreateBaseApi) | 
 | API - city root |  | 🔴 |  | 
 | API - grid root |  | 🔴 |  | 
+
+#### Board
+
+- [API OGS Board](https://github.com/OpenGeoScales/ogs-api/projects/1)
+
+#### Doc
+
+- [API doc](https://github.com/OpenGeoScales/ogs-api/wiki)
 
 ## Cloud infrastructure
 
