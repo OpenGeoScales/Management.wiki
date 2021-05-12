@@ -108,6 +108,14 @@ The goal of this phase consists of testing the integration data model schema and
 | Website v1 building | [Saif](https://github.com/S-AI-F), [Antoine P](https://github.com/gimk) | 🔴 | |
 | Website v1 content | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/TonioFr) | 🚧 | |
 
+### Articles & documentation
+
+| Tasks | Responsibles | Status | Delivery |
+| --- |--- |--- |--- |
+| Economic Activities referentials | [Antoine B](https://github.com/gimk) | 🚧 | [Economic Activities referentials](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Economic-Activities-referentials)|
+| Emissions estimation concepts | [Antoine B](https://github.com/gimk) | 🚧 | [Emissions estimation concepts](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Emissions-estimation-concepts)|
+| Project description article | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/gimk) | 🔴 | [Synthesis article](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Wiki-Article-%F0%9F%93%9D)|
+
 ### Networking
 
 | Tasks | Responsibles | Status | Delivery |
@@ -135,10 +143,10 @@ The goal of this phase consists of testing the integration data model schema and
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Short term Roadmap management | [Saif](https://github.com/S-AI-F) | 🚧 | |
-| Long term Roadmap management | [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| Long term Roadmap management | [Antoine B](https://github.com/TonioFr) | 🚧 | [long term roadmap](https://github.com/OpenGeoScales/ogs-data-exploration/wiki] |
 | Contribution rules |  |  | |
 | Issue template |  |  | |
-| Use cases definition | [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| Use cases definition | [Antoine B](https://github.com/TonioFr) | 🚧 | [Target users and Uses cases](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Target-users-and-Uses-cases)|
 
 ## Administrative
 
