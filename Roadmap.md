@@ -55,16 +55,16 @@ Nomenclature:
 
 | Takss | Responsible | Status | Delivery |
 | --- |--- |--- |--- |
-| Explore GCP | [Yann](https://github.com/bouffan) | 🔴 |   |
-| Explore CDP| [Florestan](https://github.com/florestan92) | 🚧 |   |
-| Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | 🚧 |   |
-| Explore WRI-UNFCCC| [Lara](https://github.com/lara-krm) | 🚧 | |  |
-| Explore OWID | [Line](https://github.com/linetonthat), [Jinqi](https://github.com/JinqiWANG66) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/owid/data-desc.json) |
-| Explore PRIMAP-HIST| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/primap-hist/primap-hist-data-desc.json) |
-| Explore OECD | [Ernesto](https://github.com/egregorimar) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
-| Explore CDIAC| [Diem](https://github.com/diem-ai), [Antoine H](https://github.com/ibhalin) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/cdiac/data-desc.json) |
-| Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
-| Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
+| GCP dataset description | [Yann](https://github.com/bouffan) | 🔴 |   |
+| CDP dataset description| [Florestan](https://github.com/florestan92) | 🚧 |   |
+| WRI-CAIT dataset description| [Clement](https://github.com/CJeannesson) | 🚧 |   |
+| WRI-UNFCCC dataset description| [Lara](https://github.com/lara-krm) | 🚧 | |  |
+| OWID dataset description | [Line](https://github.com/linetonthat), [Jinqi](https://github.com/JinqiWANG66) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/owid/data-desc.json) |
+| PRIMAP-HIST dataset description| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/primap-hist/primap-hist-data-desc.json) |
+| OECD dataset description | [Ernesto](https://github.com/egregorimar) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
+| CDIAC dataset description| [Diem](https://github.com/diem-ai), [Antoine H](https://github.com/ibhalin) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/cdiac/data-desc.json) |
+| EDGAR dataset description | [David](https://github.com/djam-dev) | 🚧 |  |   |
+| ADEME dataset description | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
 | Combine Data catalog | [Line](https://github.com/linetonthat), [Saif](https://github.com/S-AI-F) | 🔴 |   |
 
 #### Board
