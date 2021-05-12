@@ -24,7 +24,7 @@
 ### Explore
 
 | Takss | Responsible | Status | Delivery | 
-| --- |--- |--- |--- |--- |
+| --- |--- |--- |--- |
 | Explore GCP | [Yann](https://github.com/bouffan) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/GCP_Exploration.ipynb) | 
 | Explore CDP| [Florestan](https://github.com/florestan92) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdp/cdp-notebook.ipynb) | 
 | Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-cait-data-exploration.ipynb) |  
@@ -39,7 +39,7 @@
 ### Catalog
 
 | Takss | Responsible | Status | Delivery |
-| --- |--- |--- |--- |--- |
+| --- |--- |--- |--- |
 | Explore GCP | [Yann](https://github.com/bouffan) | ✔️  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/gcp/data-desc.json) |
 | Explore CDP| [Florestan](https://github.com/florestan92) | 🚧 |   |
 | Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | 🚧 |   |
