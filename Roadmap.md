@@ -43,9 +43,9 @@ The goal of this phase consists of testing the integration data model schema and
 | CDP - Mapping test | [Florestan](https://github.com/florestan92)  | 🚧  |  | 
 | PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | 🚧  |  | 
 | OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
-| EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🚧  |  | 
+| EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🔴  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
-| ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🚧  |  | 
+| ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 | S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 | S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 
@@ -143,7 +143,7 @@ The goal of this phase consists of testing the integration data model schema and
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Short term Roadmap management | [Saif](https://github.com/S-AI-F) | 🚧 | |
-| Long term Roadmap management | [Antoine B](https://github.com/TonioFr) | 🚧 | [long term roadmap](https://github.com/OpenGeoScales/ogs-data-exploration/wiki] |
+| Long term Roadmap management | [Antoine B](https://github.com/TonioFr) | 🚧 | [long term roadmap](https://github.com/OpenGeoScales/ogs-data-exploration/wiki) |
 | Contribution rules |  |  | |
 | Issue template |  |  | |
 | Use cases definition | [Antoine B](https://github.com/TonioFr) | 🚧 | [Target users and Uses cases](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Target-users-and-Uses-cases)|
