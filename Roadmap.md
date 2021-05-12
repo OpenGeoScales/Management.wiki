@@ -96,6 +96,7 @@ The goal of this phase consists of testing the integration data model schema and
 | EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🔴  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
 | ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
+| Cross-datasource Mapping validation | [Yann](https://github.com/bouffan)  | 🚧  |  | 
 | S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 | S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 
