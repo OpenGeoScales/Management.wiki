@@ -204,9 +204,9 @@ The goal of this phase consists of testing the integration data model schema and
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
-| Economic Activities referentials | [Antoine B](https://github.com/gimk) | 🚧 | [Economic Activities referentials](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Economic-Activities-referentials)|
-| Emissions estimation concepts | [Antoine B](https://github.com/gimk) | 🚧 | [Emissions estimation concepts](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Emissions-estimation-concepts)|
-| Project description article | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/gimk) | 🔴 | [Synthesis article](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Wiki-Article-%F0%9F%93%9D)|
+| Economic Activities referentials | [Antoine B](https://github.com/tonioFr) | 🚧 | [Economic Activities referentials](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Economic-Activities-referentials)|
+| Emissions estimation concepts | [Antoine B](https://github.com/tonioFr) | 🚧 | [Emissions estimation concepts](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Emissions-estimation-concepts)|
+| Project description article | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/tonioFr) | 🔴 | [Synthesis article](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Wiki-Article-%F0%9F%93%9D)|
 
 ### Networking
 
@@ -214,12 +214,12 @@ The goal of this phase consists of testing the integration data model schema and
 | --- |--- |--- |--- |
 | Linked'in page | [Saif](https://github.com/S-AI-F) | ✔️ | [Linked'in page](https://www.linkedin.com/company/opengeoscales/)|
 | twitter account| [Antoine B](https://github.com/TonioFr) | 🚧 | |
-| Partners referencing | [Saif](https://github.com/S-AI-F) | 🚧 | [potential partners](https://github.com/OpenGeoScales/Management/tree/main/partnership)|
+| Partners referencing | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/tonioFr)  | 🚧 | [potential partners](https://github.com/OpenGeoScales/Management/tree/main/partnership)|
 | Partnerships - Open Knowledge Foundation | [Saif](https://github.com/S-AI-F), | 🚧 | |
 | Partnerships - GCP | [Saif](https://github.com/S-AI-F), | 🚧 | |
 | Partnerships - WRI | [Saif](https://github.com/S-AI-F), | 🚧 | |
 | Partnerships - IGE | [Saif](https://github.com/S-AI-F), | 🚧 | |
-| Partnerships - Carbone4 | [Saif](https://github.com/S-AI-F), | 🚧 | |
+| Partnerships - Carbone4 | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/tonioFr)  | 🚧 | |
 
 ### Events
 
