@@ -1,6 +1,14 @@
 
 # Global view
 
+
+
+
+<p align="center">
+  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/OGS%20-%20Features.png" />
+</p>
+
+
 - To do: 🔴
 - In progress: 🚧
 - Done: ✔️
