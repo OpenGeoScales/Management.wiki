@@ -15,7 +15,12 @@
 
 # OGS-v0
 
-## Data Tasks
+## Data Features
+
+<p align="center">
+  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Data%20workflow.png" />
+</p>
+
 ### OGS-Explore
 
 | Takss | Responsible | Status | Notebooks | Data catalog |
