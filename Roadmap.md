@@ -1,7 +1,7 @@
 
 # Global view
 
-This document porivdes a global view of the OpenGeoScals project features and status with respect to its different dimensions.
+This document provides a global view of the OpenGeoScales project features and status with respect to its different dimensions.
 
 
 <p align="center">
