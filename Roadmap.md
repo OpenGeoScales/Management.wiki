@@ -55,7 +55,7 @@ Nomenclature:
 
 | Takss | Responsible | Status | Delivery |
 | --- |--- |--- |--- |
-| Explore GCP | [Yann](https://github.com/bouffan) | ✔️  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/gcp/data-desc.json) |
+| Explore GCP | [Yann](https://github.com/bouffan) | 🔴 |   |
 | Explore CDP| [Florestan](https://github.com/florestan92) | 🚧 |   |
 | Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | 🚧 |   |
 | Explore WRI-UNFCCC| [Lara](https://github.com/lara-krm) | 🚧 | |  |
@@ -93,7 +93,7 @@ The goal of this phase consists of testing the integration data model schema and
 | CDP - Mapping test | [Florestan](https://github.com/florestan92)  | 🚧  |  | 
 | PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | 🚧  |  | 
 | OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
-| EDGAR - Mapping test | [David](https://github.com/djam-dev) | 🔴  |  | 
+| EDGAR - Mapping test | [David](https://github.com/djam-dev), [Yann](https://github.com/bouffan) | 🔴  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
 | ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 | Cross-datasource Mapping validation | [Yann](https://github.com/bouffan)  | 🚧  |  | 
