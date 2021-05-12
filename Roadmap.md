@@ -1,14 +1,14 @@
 
 # Global view
 
-
+This document porivdes a global view of teh OpenGeoScals project features and status at different dimensions.
 
 
 <p align="center">
   <img src="https://github.com/OpenGeoScales/Management/blob/main/images/OGS%20-%20Features.png" />
 </p>
 
-
+Nomenclature: 
 - To do: 🔴
 - In progress: 🚧
 - Done: ✔️
