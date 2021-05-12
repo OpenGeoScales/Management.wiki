@@ -21,22 +21,38 @@
   <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Data%20workflow.png" />
 </p>
 
-### OGS-Explore
+### Explore
 
-| Takss | Responsible | Status | Notebooks | Data catalog |
+| Takss | Responsible | Status | Delivery | 
 | --- |--- |--- |--- |--- |
-| Explore GCP | [Yann](https://github.com/bouffan) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/GCP_Exploration.ipynb) | [GCP Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/gcp/data-desc.json) |
-| Explore CDP| [Florestan](https://github.com/florestan92) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdp/cdp-notebook.ipynb) |  |
-| Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-cait-data-exploration.ipynb) |  |
-| Explore WRI-UNFCCC| [Lara](https://github.com/lara-krm) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-data-exploration.ipynb) |  |
-| Explore OWID | [Line](https://github.com/linetonthat) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-data-exploration.ipynb) |  [OWID Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/owid/data-desc.json) |
-| Explore PRIMAP-HIST| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/primap-hist/primap-hist-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/primap-hist/primap-hist-data-desc.json) |
-| Explore OECD | [Ernesto](https://github.com/egregorimar) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/oecd/oecd-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
-| Explore CDIAC| [Diem](https://github.com/diem-ai), [Antoine H](https://github.com/ibhalin) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/cdiac_analysis_diemb.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/cdiac/data-desc.json) |
+| Explore GCP | [Yann](https://github.com/bouffan) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/GCP_Exploration.ipynb) | 
+| Explore CDP| [Florestan](https://github.com/florestan92) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdp/cdp-notebook.ipynb) | 
+| Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-cait-data-exploration.ipynb) |  
+| Explore WRI-UNFCCC| [Lara](https://github.com/lara-krm) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-data-exploration.ipynb) |  
+| Explore OWID | [Line](https://github.com/linetonthat) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-data-exploration.ipynb) | |
+| Explore PRIMAP-HIST| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/primap-hist/primap-hist-exploration.ipynb) |  
+| Explore OECD | [Ernesto](https://github.com/egregorimar) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/oecd/oecd-data-exploration.ipynb) |  
+| Explore CDIAC| [Diem](https://github.com/diem-ai), [Antoine H](https://github.com/ibhalin) | ✔️ | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/cdiac_analysis_diemb.ipynb) |  
 | Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
-| Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/ademe/ademe-beges-data-exploration.ipynb) |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
+| Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 | [Raw Data Exploration](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/ademe/ademe-beges-data-exploration.ipynb) | 
 
-### OGS-Integrate
+### Catalog
+
+| Takss | Responsible | Status | Delivery |
+| --- |--- |--- |--- |--- |
+| Explore GCP | [Yann](https://github.com/bouffan) | ✔️  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/gcp/data-desc.json) |
+| Explore CDP| [Florestan](https://github.com/florestan92) | 🚧 |   |
+| Explore WRI-CAIT| [Clement](https://github.com/CJeannesson) | 🚧 |   |
+| Explore WRI-UNFCCC| [Lara](https://github.com/lara-krm) | 🚧 | |  |
+| Explore OWID | [Line](https://github.com/linetonthat) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/owid/data-desc.json) |
+| Explore PRIMAP-HIST| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/primap-hist/primap-hist-data-desc.json) |
+| Explore OECD | [Ernesto](https://github.com/egregorimar) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
+| Explore CDIAC| [Diem](https://github.com/diem-ai), [Antoine H](https://github.com/ibhalin) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/cdiac/data-desc.json) |
+| Explore EDGAR | [David](https://github.com/djam-dev) | 🚧 |  |   |
+| Explore ADEME | [Saif](https://github.com/S-AI-F), [Gael](https://github.com/gaelfortin) | 🚧 |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/ademe/ademe-data-description.json) |
+| Combine Data catalog | [Line](https://github.com/linetonthat), [Saif](https://github.com/S-AI-F) | 🔴 |   |
+
+### Integrate
 
 #### Testing integration model
 
@@ -62,7 +78,7 @@ The goal of this phase consists of testing the integration data model schema and
 | S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 | S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
 
-#### Data source integration
+#### Integration through connector framework
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
@@ -78,7 +94,7 @@ The goal of this phase consists of testing the integration data model schema and
 | CDIAC - Integration | [Diem](https://github.com/diem-ai) | 🔴  |  | 
 | ADEME - Integration | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 
-### OGS-Store
+### Store
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
@@ -89,7 +105,7 @@ The goal of this phase consists of testing the integration data model schema and
 | sectors table validation |  | 🔴  |  | 
 | gas table validation |  | 🔴  |  | 
 
-### OGS-Expose
+### Expose
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
