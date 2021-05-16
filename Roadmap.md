@@ -244,9 +244,9 @@ The goal of this phase consists of testing the integration data model schema and
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
-| Association building | [Saif](https://github.com/S-AI-F), [David](https://github.com/djam-dev), [Sophie](https://github.com/SoSo-V) | ✔️ | |
+| Association building | [Saif](https://github.com/S-AI-F), [David](https://github.com/djam-dev), [Sophie](https://github.com/SoSo-V) | ✔️ | [Official declaration](https://www.journal-officiel.gouv.fr/document/associations_b/202100141310)|
 | Bank account | [Sophie](https://github.com/SoSo-V) | 🚧 | |
-| SIRET request | [Saif](https://github.com/S-AI-F) | 🚧 | |
+| SIREN number | [Saif](https://github.com/S-AI-F) | ✔️ | [SIREN](https://www.societe.com/societe/opengeoscales-899106181.html)|
 
 ## Funding
 
