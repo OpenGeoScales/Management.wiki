@@ -93,12 +93,13 @@ The goal of this phase consists of testing the integration data model schema and
 | CDP - Mapping test | [Florestan](https://github.com/florestan92)  | 🚧  |  | 
 | PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | 🚧  |  | 
 | OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
-| EDGAR - Mapping test | [David](https://github.com/djam-dev), [Yann](https://github.com/bouffan) | 🔴  |  | 
+| EDGAR - Mapping test | [David](https://github.com/djam-dev), [Yann](https://github.com/bouffan) | 🚧  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
 | ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 | Cross-datasource Mapping validation | [Yann](https://github.com/bouffan)  | 🚧  |  | 
-| S3 storage structure | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
-| S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
+| S3 storage structure | [Saif](https://github.com/S-AI-F) | ✔️  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
+| S3 copying raw data| [Saif](https://github.com/S-AI-F) | ✔️  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
+| S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
 
 #### Integration through connector framework
 
@@ -138,7 +139,7 @@ The goal of this phase consists of testing the integration data model schema and
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Storage data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub), [Diem](https://github.com/diem-ai), [David](https://github.com/djam-dev)  | 🚧  | [Storage data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
-| Data base building | [Rafael](https://github.com/RafaelCartenet)  | 🚧  |  | 
+| Database building | [Rafael](https://github.com/RafaelCartenet)  | 🚧  |  | 
 | geo_component table validation |  | 🔴  |  | 
 | emissions table validation |  | 🔴  |  | 
 | sectors table validation |  | 🔴  |  | 
@@ -182,7 +183,7 @@ The goal of this phase consists of testing the integration data model schema and
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
-| Access management | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 management doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake) | 
+| Access management | [Saif](https://github.com/S-AI-F) | ✔️  | [S3 access management](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-access---IAM) | 
 | Finance management| [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  |  | 
 
 ## Communication
@@ -191,11 +192,11 @@ The goal of this phase consists of testing the integration data model schema and
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
-| Logo creation | [Antoine](https://github.com/gimk) | ✔️ | [Logo visuals](https://drive.google.com/drive/u/1/folders/1jI-u225KRDu8V8DyJ3MoGhqoK4TYFiCg)|
-| Graphical charter | [Antoine](https://github.com/gimk) | ✔️ | [Graphical template](https://drive.google.com/drive/u/1/folders/1jI-u225KRDu8V8DyJ3MoGhqoK4TYFiCg)|
-| Website v0 repository | [Saif](https://github.com/S-AI-F) | 🔴 | |
-| Website v0 content | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/TonioFr) | 🚧 | |
-| Website v1 template | [Antoine](https://github.com/gimk) | ✔️ | [website templates benchmark](https://docs.google.com/document/d/1HmAr6rqY0sF8f9dciIATlQL_amodzU0anZxYO30_y9Q/edit)|
+| Logo creation | [Antoine P](https://github.com/gimk) | ✔️ | [Logo visuals](https://drive.google.com/drive/u/1/folders/1jI-u225KRDu8V8DyJ3MoGhqoK4TYFiCg)|
+| Graphical charter | [Antoine P](https://github.com/gimk) | ✔️ | [Graphical template](https://drive.google.com/drive/u/1/folders/1jI-u225KRDu8V8DyJ3MoGhqoK4TYFiCg)|
+| Website v0 repository | [Saif](https://github.com/S-AI-F) | ✔️ | [Repos website](https://github.com/OpenGeoScales/website) |
+| Website v0 content | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/TonioFr), [Antoine P](https://github.com/gimk) | 🚧 | [website](https://opengeoscales.github.io/website/) |
+| Website v1 template | [Antoine P](https://github.com/gimk) | ✔️ | [website templates benchmark](https://docs.google.com/document/d/1HmAr6rqY0sF8f9dciIATlQL_amodzU0anZxYO30_y9Q/edit)|
 | Website v1 repository | [Saif](https://github.com/S-AI-F) | 🔴 | |
 | Website v1 building | [Saif](https://github.com/S-AI-F), [Antoine P](https://github.com/gimk) | 🔴 | |
 | Website v1 content | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/TonioFr) | 🚧 | |
@@ -227,7 +228,7 @@ The goal of this phase consists of testing the integration data model schema and
 | --- |--- |--- |--- |
 | Events referencing | [Saif](https://github.com/S-AI-F) | 🚧 | [Events inventory](https://github.com/OpenGeoScales/Management/tree/main/events)|
 | Net Zero Challenge | [Saif](https://github.com/S-AI-F) | ✔️ | |
-| Open data Days |  |  | |
+| Open data Days | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/tonioFr) | 🚧 | |
 | Cop26 |  |  | |
 
 ## Product management
@@ -238,7 +239,7 @@ The goal of this phase consists of testing the integration data model schema and
 | Long term Roadmap management | [Antoine B](https://github.com/TonioFr) | 🚧 | [long term roadmap](https://github.com/OpenGeoScales/ogs-data-exploration/wiki) |
 | Contribution rules |  |  | |
 | Issue template |  |  | |
-| Use cases definition | [Antoine B](https://github.com/TonioFr) | 🚧 | [Target users and Uses cases](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Target-users-and-Uses-cases)|
+| Use cases definition | [Antoine B](https://github.com/TonioFr), [Line](https://github.com/linetonthat) | 🚧 | [Target users and Uses cases](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Target-users-and-Uses-cases)|
 
 ## Administrative
 
