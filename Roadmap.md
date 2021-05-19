@@ -15,13 +15,11 @@ Nomenclature:
 
 # OGS-v0
 
-## 3 months roadmap
+## Data Features
 
 <p align="center">
   <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Roadmap and needs (1).png" />
 </p>
-
-## Data Features
 
 ### Explore
 
