@@ -5,7 +5,7 @@ This document provides a global view of the OpenGeoScales project features and s
 
 
 <p align="center">
-  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/0Features.png" />
+  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Features.png" />
 </p>
 
 Nomenclature: 
@@ -18,14 +18,10 @@ Nomenclature:
 ## 3 months roadmap
 
 <p align="center">
-  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Features.png" />
+  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Roadmap and needs (1).png" />
 </p>
 
 ## Data Features
-
-<p align="center">
-  <img src="https://github.com/OpenGeoScales/Management/blob/main/images/Roadmap and needs (1).png" />
-</p>
 
 ### Explore
 
