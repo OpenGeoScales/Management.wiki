@@ -87,11 +87,11 @@ The goal of this phase consists of testing the integration data model schema and
 | Staging data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub)  | ✔️ | [Staging data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
 | Staging data mapping| [Saif](https://github.com/S-AI-F)  | ✔️ | [Staging data mapping doc](https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787) | 
 | GCP - Mapping test | [Yann](https://github.com/bouffan)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/Mapping_GCP.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/gcp/mapped/mapped_data_GCP.json) | 
-| OWID - Mapping test | [Line](https://github.com/linetonthat)  | 🚧  |  | 
-| WRI-CAIT - Mapping test | [Clement](https://github.com/CJeannesson)  | 🚧  |  | 
-| WRI-UNFCCC - Mapping test | [Lara](https://github.com/lara-krm)  | 🚧  |  | 
+| OWID - Mapping test | [Line](https://github.com/linetonthat)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/owid/Mapping_OWID_v2.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/owid/mapped/mapped_data_OWID.json) | 
+| WRI-CAIT - Mapping test | [Clement](https://github.com/CJeannesson)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/mapping_cait.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/wri/mapped/mapped_data_wri-cait.json) | 
+| WRI-UNFCCC - Mapping test | [Lara](https://github.com/lara-krm)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-mapping-json.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/wri/mapped/mapped_data_wri-unfccc.json) | 
+| PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/primap-hist/mapping_primap-hist.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/data/ghg-emissions/primap-hist/mapped) | 
 | CDP - Mapping test | [Florestan](https://github.com/florestan92)  | 🚧  |  | 
-| PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | 🚧  |  | 
 | OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
 | EDGAR - Mapping test | [David](https://github.com/djam-dev), [Yann](https://github.com/bouffan) | 🚧  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
@@ -105,7 +105,7 @@ The goal of this phase consists of testing the integration data model schema and
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
-| Building connector framework | [Rafael](https://github.com/RafaelCartenet) | ✔️ | [Connectors Tutoriall doc](https://github.com/OpenGeoScales/ogs-connectors) |
+| Building connector framework | [Rafael](https://github.com/RafaelCartenet) | ✔️ | [Connectors Tutorial doc](https://github.com/OpenGeoScales/ogs-connectors) |
 | GCP - Integration | [Yann](https://github.com/bouffan)  | 🔴  |  | 
 | OWID - Integration | [Line](https://github.com/linetonthat)  | 🔴  |  | 
 | WRI-CAIT - Integration| [Clement](https://github.com/CJeannesson)  | 🔴  |  | 
