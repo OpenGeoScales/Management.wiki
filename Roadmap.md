@@ -56,9 +56,9 @@ Nomenclature:
 | Takss | Responsible | Status | Delivery |
 | --- |--- |--- |--- |
 | GCP dataset description | [Yann](https://github.com/bouffan) | 🔴 |   |
-| CDP dataset description| [Florestan](https://github.com/florestan92) | 🚧 |   |
-| WRI-CAIT dataset description| [Clement](https://github.com/CJeannesson) | 🚧 |   |
-| WRI-UNFCCC dataset description| [Lara](https://github.com/lara-krm) | 🚧 | |  |
+| CDP dataset description| [Florestan](https://github.com/florestan92) | 🔴 |   |
+| WRI-CAIT dataset description| [Clement](https://github.com/CJeannesson) | ✔️ | [Data Catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/wri/wri-cait-data-desc.json)  |
+| WRI-UNFCCC dataset description| [Lara](https://github.com/lara-krm) | 🔴 | |  |
 | OWID dataset description | [Line](https://github.com/linetonthat), [Jinqi](https://github.com/JinqiWANG66) | ✔️ |  [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/owid/data-desc.json) |
 | PRIMAP-HIST dataset description| [Sebastien](https://github.com/sebastienbourgeois) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/primap-hist/primap-hist-data-desc.json) |
 | OECD dataset description | [Ernesto](https://github.com/egregorimar) | ✔️ |   [Data catalog](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data-catalog/ghg-emissions/oecd/oecd-data-description.json) |
@@ -86,36 +86,37 @@ The goal of this phase consists of testing the integration data model schema and
 | --- |--- |--- |--- |
 | Staging data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub)  | ✔️ | [Staging data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
 | Staging data mapping| [Saif](https://github.com/S-AI-F)  | ✔️ | [Staging data mapping doc](https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787) | 
+| S3 storage structure | [Saif](https://github.com/S-AI-F) | ✔️  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
+| S3 copying raw data| [Saif](https://github.com/S-AI-F) | ✔️  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
 | GCP - Mapping test | [Yann](https://github.com/bouffan)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/gcp/Mapping_GCP.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/gcp/mapped/mapped_data_gcp.json) | 
 | OWID - Mapping test | [Line](https://github.com/linetonthat)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/owid/Mapping_OWID_v2.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/owid/mapped/mapped_data_OWID.json) | 
 | WRI-CAIT - Mapping test | [Clement](https://github.com/CJeannesson)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/mapping_cait.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/wri/mapped/mapped_data_wri-cait.json) | 
 | WRI-UNFCCC - Mapping test | [Lara](https://github.com/lara-krm)  | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/wri/wri-unfccc-mapping-json.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/wri/mapped/mapped_data_wri-unfccc.json) | 
 | PRIMAP-HIST - Mapping test | [Sebastien](https://github.com/sebastienbourgeois) | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/primap-hist/mapping_primap-hist.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/data/ghg-emissions/primap-hist/mapped) | 
 | EDGAR - Mapping test | [David](https://github.com/djam-dev), [Yann](https://github.com/bouffan) | ✔️  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/edgar/Mapping_edgar.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/data/ghg-emissions/edgar/mapped) | 
+| OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | ✔️  | | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/oecd/mapping-oecd.ipynb), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/data/ghg-emissions/oecd/mapped/mapped_data_oecd.json) | 
 | CDP - Mapping test | [Florestan](https://github.com/florestan92)  | 🚧  |  | 
-| OECD - Mapping test | [Ernesto](https://github.com/egregorimar) | 🚧  |  | 
 | CDIAC - Mapping test | [Diem](https://github.com/diem-ai) | 🚧  | [Mapping script](https://github.com/OpenGeoScales/ogs-data-exploration/tree/main/notebooks/ghg-emissions/cdiac/mapping), [Mapped data](https://github.com/OpenGeoScales/ogs-data-exploration/blob/main/notebooks/ghg-emissions/cdiac/mapping/landuse.json) | 
 | ADEME - Mapping test | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
 | Cross-datasource Mapping validation | [Yann](https://github.com/bouffan)  | 🚧  |  | 
-| S3 storage structure | [Saif](https://github.com/S-AI-F) | ✔️  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
-| S3 copying raw data| [Saif](https://github.com/S-AI-F) | ✔️  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
-| S3 copying mapped data | [Saif](https://github.com/S-AI-F) | 🚧  | [S3 storage doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-AWS-S3) | 
+
+
 
 #### Integration through connector framework
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Building connector framework | [Rafael](https://github.com/RafaelCartenet) | ✔️ | [Connectors Tutorial doc](https://github.com/OpenGeoScales/ogs-connectors) |
-| GCP - Integration | [Yann](https://github.com/bouffan)  | 🔴  |  | 
-| OWID - Integration | [Line](https://github.com/linetonthat)  | 🔴  |  | 
-| WRI-CAIT - Integration| [Clement](https://github.com/CJeannesson)  | 🔴  |  | 
-| WRI-UNFCCC - Integration | [Lara](https://github.com/lara-krm)  | 🔴 |  | 
-| CDP - Integration | [Florestan](https://github.com/florestan92)  | 🔴  |  | 
-| PRIMAP-HIST - Integration | [Sebastien](https://github.com/sebastienbourgeois) | 🔴  |  | 
-| OECD - Integration | [Ernesto](https://github.com/egregorimar) | 🔴  |  | 
-| EDGAR - Integration | [David](https://github.com/djam-dev) | 🔴  |  | 
+| GCP - Integration | [Rafael](https://github.com/RafaelCartenet) [Yann](https://github.com/bouffan)  | ✔️  | [GCP connector](https://github.com/OpenGeoScales/ogs-connectors/tree/main/src/ogs_connectors/pipelines/gcp) | 
+| OWID - Integration | [Rafael](https://github.com/RafaelCartenet) [Line](https://github.com/linetonthat)  | 🔴  |  | 
+| WRI-CAIT - Integration| [Rafael](https://github.com/RafaelCartenet) [Clement](https://github.com/CJeannesson)  | 🔴  |  | 
+| WRI-UNFCCC - Integration | [Rafael](https://github.com/RafaelCartenet) [Lara](https://github.com/lara-krm)  | 🔴 |  | 
+| CDP - Integration | [Rafael](https://github.com/RafaelCartenet) [Florestan](https://github.com/florestan92)  | 🔴  |  | 
+| PRIMAP-HIST - Integration | [Rafael](https://github.com/RafaelCartenet) [Sebastien](https://github.com/sebastienbourgeois) | 🔴  |  | 
+| OECD - Integration | [Rafael](https://github.com/RafaelCartenet) [Ernesto](https://github.com/egregorimar) | 🔴  |  | 
+| EDGAR - Integration | [Rafael](https://github.com/RafaelCartenet) [Yann](https://github.com/bouffan) [David](https://github.com/djam-dev) | 🔴  |  | 
 | CDIAC - Integration | [Diem](https://github.com/diem-ai) | 🔴  |  | 
-| ADEME - Integration | [Gael](https://github.com/gaelfortin) | 🔴  |  | 
+| ADEME - Integration | [Rafael](https://github.com/RafaelCartenet) | ✔️  | [ADEME connector](https://github.com/OpenGeoScales/ogs-connectors/tree/main/src/ogs_connectors/pipelines/gcp) | 
 
 #### Slack channel
 
@@ -184,7 +185,7 @@ The goal of this phase consists of testing the integration data model schema and
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Access management | [Saif](https://github.com/S-AI-F) | ✔️  | [S3 access management](https://github.com/OpenGeoScales/ogs-connectors/wiki/Datalake-access---IAM) | 
-| Finance management| [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  |  | 
+| Billing management| [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  |  | 
 
 ## Communication
 
@@ -228,7 +229,7 @@ The goal of this phase consists of testing the integration data model schema and
 | --- |--- |--- |--- |
 | Events referencing | [Saif](https://github.com/S-AI-F) | 🚧 | [Events inventory](https://github.com/OpenGeoScales/Management/tree/main/events)|
 | Net Zero Challenge | [Saif](https://github.com/S-AI-F) | ✔️ | |
-| Open data Days | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/tonioFr) | 🚧 | |
+| Open data Days | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/tonioFr) | ✔️ | |
 | Cop26 |  |  | |
 
 ## Product management
