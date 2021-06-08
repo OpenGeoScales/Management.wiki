@@ -223,14 +223,14 @@ The goal of this phase consists of testing the integration data model schema and
 | --- |--- |--- |--- |
 | Economic Activities referentials | [Antoine B](https://github.com/tonioFr) | 🚧 | [Economic Activities referentials](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Economic-Activities-referentials)|
 | Emissions estimation concepts | [Antoine B](https://github.com/tonioFr) | 🚧 | [Emissions estimation concepts](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Emissions-estimation-concepts)|
-| Project description article | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/tonioFr) | 🔴 | [Synthesis article](https://github.com/OpenGeoScales/ogs-data-exploration/wiki/Wiki-Article-%F0%9F%93%9D)|
+| Project description article | [Saif](https://github.com/S-AI-F), [Antoine B](https://github.com/tonioFr) | ✔️ | [Synthesis article](https://github.com/OpenGeoScales/ogs-data-exploration/wiki#what-is-opengeoscales-)|
 
 ### Networking
 
 | Tasks | Responsibles | Status | Delivery |
 | --- |--- |--- |--- |
 | Linked'in page | [Saif](https://github.com/S-AI-F) | ✔️ | [Linked'in page](https://www.linkedin.com/company/opengeoscales/)|
-| twitter account| [Antoine B](https://github.com/TonioFr) | 🚧 | |
+| twitter account| [Antoine B](https://github.com/TonioFr) | ✔️ |[twitter account > follow it!](https://twitter.com/OpenGeoScales) |
 | Partners referencing | [Saif](https://github.com/S-AI-F),  [Antoine B](https://github.com/tonioFr)  | 🚧 | [potential partners](https://github.com/OpenGeoScales/Management/tree/main/partnership)|
 | Partnerships - Open Knowledge Foundation | [Saif](https://github.com/S-AI-F), | 🚧 | |
 | Partnerships - GCP | [Saif](https://github.com/S-AI-F), | 🚧 | |
