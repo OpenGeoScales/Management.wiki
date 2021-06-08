@@ -25,6 +25,8 @@ Nomenclature:
 
 #### Goals
 
+Explore ghg emissions data provided by various data sources and share data analysis notebooks.
+
 #### Tasks
 
 | Tasks | Responsible | Status | Delivery | 
@@ -44,12 +46,12 @@ Nomenclature:
 
 - [Data Exploration Board](https://github.com/OpenGeoScales/ogs-data-exploration/projects/1)
 
-#### Doc
-
 
 ### Catalog
 
 #### Goals
+
+Document data sources by referencing metadata and providing a json file synthesizing data secription (spatial and temporal converage, resolution, completeness...)
 
 #### Tasks
 
@@ -101,7 +103,6 @@ The goal of this phase consists of testing the integration data model schema and
 | Cross-datasource Mapping validation | [Yann](https://github.com/bouffan)  | 🚧  |  | 
 
 
-
 #### Integration through connector framework
 
 | Tasks | Responsibles | Status | Delivery |
@@ -131,7 +132,7 @@ The goal of this phase consists of testing the integration data model schema and
 - [Data model definition](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model)
 - [Data mapping specification](https://docs.google.com/spreadsheets/d/1CnTpHjZZZepgJ1o1VuQUN61ZaLLRtM1OhZzJU9HCPaY/edit#gid=2038606787)
 
-### Store
+### Aggregate
 
 #### Goals
 
@@ -179,6 +180,20 @@ The goal of this phase consists of testing the integration data model schema and
 #### Slack channel
 
 - [ogs-data-engineering](https://join.slack.com/share/zt-q7gdqa9h-6L62afU68igNCZRR1M3qMg)
+
+### Data lifecycle overview
+
+| data source | raw exploration | staging - mapping testing | mapped - integration fwk | aggregated - mongodb storage | exposed - mongodb vue | visualized - Shiny web app |
+| --- |--- |--- |--- |--- |--- |--- |
+| gcp  |✔️   | ✔️   | ✔️   | 🚧 | 🚧 |🔴|
+| ademe |✔️   | ✔️   | ✔️   | 🚧 | 🚧 |🔴|
+| wri-cait|✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
+| wri-unfccc |✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
+| owid |✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
+| oecd |✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
+| edgar |✔️   | 🚧   | 🔴   | 🔴 | 🔴 |🔴|
+| cdp |✔️   | 🚧   | 🔴   | 🔴 | 🔴 |🔴|
+| cdiac |✔️   | 🚧   | 🔴   | 🔴 | 🔴 |🔴|
 
 ## Cloud infrastructure
 
