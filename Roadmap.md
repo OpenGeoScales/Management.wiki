@@ -111,13 +111,13 @@ The goal of this phase consists of testing the integration data model schema and
 | GCP - Integration | [Rafael](https://github.com/RafaelCartenet) [Yann](https://github.com/bouffan)  | ✔️  | [GCP connector](https://github.com/OpenGeoScales/ogs-connectors/tree/main/src/ogs_connectors/pipelines/gcp) | 
 | OWID - Integration | [Rafael](https://github.com/RafaelCartenet) [Line](https://github.com/linetonthat)  | 🔴  |  | 
 | WRI-CAIT - Integration| [Rafael](https://github.com/RafaelCartenet) [Clement](https://github.com/CJeannesson)  | 🔴  |  | 
-| WRI-UNFCCC - Integration | [Rafael](https://github.com/RafaelCartenet) [Lara](https://github.com/lara-krm)  | 🔴 |  | 
+| WRI-UNFCCC - Integration | [Rafael](https://github.com/RafaelCartenet) [Lara](https://github.com/lara-krm)  | ✔️ |  | 
 | CDP - Integration | [Rafael](https://github.com/RafaelCartenet) [Florestan](https://github.com/florestan92)  | 🔴  |  | 
 | PRIMAP-HIST - Integration | [Rafael](https://github.com/RafaelCartenet) [Sebastien](https://github.com/sebastienbourgeois) | 🔴  |  | 
 | OECD - Integration | [Rafael](https://github.com/RafaelCartenet) [Ernesto](https://github.com/egregorimar) | 🔴  |  | 
 | EDGAR - Integration | [Rafael](https://github.com/RafaelCartenet) [Yann](https://github.com/bouffan) [David](https://github.com/djam-dev) | 🔴  |  | 
 | CDIAC - Integration | [Diem](https://github.com/diem-ai) | 🔴  |  | 
-| ADEME - Integration | [Rafael](https://github.com/RafaelCartenet) | ✔️  | [ADEME connector](https://github.com/OpenGeoScales/ogs-connectors/tree/main/src/ogs_connectors/pipelines/gcp) | 
+| ADEME - Integration | [Rafael](https://github.com/RafaelCartenet) | 🚧  | [ADEME connector](https://github.com/OpenGeoScales/ogs-connectors/tree/main/src/ogs_connectors/pipelines/gcp) | 
 
 #### Slack channel
 
@@ -165,7 +165,7 @@ The goal of this phase consists of testing the integration data model schema and
 | --- |--- |--- |--- |
 | Exposure data model | [Rafael](https://github.com/RafaelCartenet), [Gilles](https://github.com/gillesgit-hub), [Saif](https://github.com/S-AI-F) | 🚧  | [Exposure data model doc](https://github.com/OpenGeoScales/ogs-connectors/wiki/Data-model) | 
 | API filters specification | [Saif](https://github.com/S-AI-F) | 🚧  | [Filters sepcificationl doc](https://github.com/OpenGeoScales/ogs-api/wiki/Filters) | 
-| API - country root | [Gilles](https://github.com/gillesgit-hub) | 🚧  | [API repository](https://github.com/OpenGeoScales/ogs-api/tree/feature/CreateBaseApi) | 
+| API - country root | [Gilles](https://github.com/gillesgit-hub) | ✔️  | [API repository](https://github.com/OpenGeoScales/ogs-api/tree/feature/CreateBaseApi) | 
 | API - city root |  | 🔴 |  | 
 | API - grid root |  | 🔴 |  | 
 
@@ -185,10 +185,10 @@ The goal of this phase consists of testing the integration data model schema and
 
 | data source | raw exploration | staging - mapping testing | mapped - integration fwk | aggregated - mongodb storage | exposed - mongodb vue | visualized - Shiny web app |
 | --- |--- |--- |--- |--- |--- |--- |
-| gcp  |✔️   | ✔️   | ✔️   | 🚧 | 🚧 |🔴|
+| gcp  |✔️   | ✔️   | ✔️   | ✔️ | ✔️ |✔️|
 | ademe |✔️   | ✔️   | ✔️   | 🚧 | 🚧 |🔴|
 | wri-cait|✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
-| wri-unfccc |✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
+| wri-unfccc |✔️   | ✔️   | ✔️   | ✔️ | ✔️ |✔️|
 | owid |✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
 | oecd |✔️   | ✔️   | 🔴   | 🔴 | 🔴 |🔴|
 | edgar |✔️   | 🚧   | 🔴   | 🔴 | 🔴 |🔴|
